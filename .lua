@@ -1849,7 +1849,7 @@ FarmSection:Toggle({
     Title = "Auto Equip Weight",
     Desc = "Equipa la mejor herramienta de ejercicio",
     Value = false,
-    Callback = function(v)
+    Callback = function(v) State.AutoEquipWeight = v; if v then EquipWeightOnce() end end
         State.AutoEquipWeight = v
         if v then
             task.spawn(function()
